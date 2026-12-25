@@ -101,13 +101,9 @@ The application checks that all four measurements are entered and fall within th
 ## Screenshots
 
 ### Valid Input
-
-![Valid Input](https://github.com/abinayaselvakumar02/Iris-Flower-Prediction-App/blob/main/valid_input_png.png)
+![Valid Input](valid_input_png.png)
 
 ### Invalid Input
-
-![Invalid Input](https://github.com/abinayaselvakumar02/Iris-Flower-Prediction-App/blob/main/invalid_input_png.png)
-
-## Conclusion
+![Invalid Input](invalid_input_png.png)
 
 This project demonstrates the process of taking a machine learning model from training to deployment. It provided practical experience with Scikit-learn, model saving using Joblib, and building an interactive web application with Gradio.
