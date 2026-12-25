@@ -107,16 +107,6 @@ The application checks that all four measurements are entered and fall within th
 ![Invalid Input](invalid_input_png.png)
 
 
-### Valid Input
-![Valid Input](valid_input_png.png)
-
-![Valid Input and Prediction](valid_input_png.png)
-
-### Invalid Input
-
-![Invalid Input and Error Message](invalid_input_png.png)
-
-![Invalid Input](invalid_input_png.png)
 
 ## Conclusion
 
