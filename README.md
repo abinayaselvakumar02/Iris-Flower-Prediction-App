@@ -101,13 +101,12 @@ The application checks that all four measurements are entered and fall within th
 ## Screenshots
 
 ### Valid Input
-![Valid Input](valid_input_png.png)<img width="1920" height="1080" alt="valid_input_png" src="https://github.com/user-attachments/assets/c91eff50-f50a-465f-8119-d1cdcd2b558e" />
 
+![Valid Input](./valid_input_png.png)
 
 ### Invalid Input
-![Invalid Input](invalid_input_png.png) <img width="1920" height="1080" alt="invalid_input_png" src="https://github.com/user-attachments/assets/9b9f7d3c-eef2-4a09-a0de-23b8443f2044" />
 
-
+![Invalid Input](./invalid_input_png.png)
 
 
 ## Conclusion
