@@ -101,9 +101,13 @@ The application checks that all four measurements are entered and fall within th
 ## Screenshots
 
 ### Valid Input
-![Valid Input](valid_input_png.png)
+
+![Valid Input and Prediction](valid_input_png.png)
 
 ### Invalid Input
-![Invalid Input](invalid_input_png.png)
+
+![Invalid Input and Error Message](invalid_input_png.png)
+
+## Conclusion
 
 This project demonstrates the process of taking a machine learning model from training to deployment. It provided practical experience with Scikit-learn, model saving using Joblib, and building an interactive web application with Gradio.
