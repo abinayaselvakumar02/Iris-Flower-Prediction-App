@@ -102,12 +102,11 @@ The application checks that all four measurements are entered and fall within th
 
 ### Valid Input
 
-![Valid Input](./valid_input_png.png)
+![Valid Input](https://github.com/abinayaselvakumar02/Iris-Flower-Prediction-App/blob/main/valid_input_png.png)
 
 ### Invalid Input
 
-![Invalid Input](./invalid_input_png.png)
-
+![Invalid Input](https://github.com/abinayaselvakumar02/Iris-Flower-Prediction-App/blob/main/invalid_input_png.png)
 
 ## Conclusion
 
